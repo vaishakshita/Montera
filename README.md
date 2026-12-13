@@ -314,7 +314,8 @@ Backend:
 https://montera-backend.onrender.com/
 
 ## Future Enhancements
-
+- Smart expense categorization
+- Unusual spending detection
 - AI - powered monthly financial summaries.
 - Smart spending recommendations
 - Export transaction as CSV/PDF
