@@ -40,7 +40,8 @@ const page = () => {
       return;
     }
     if (!res.ok) {
-      toast.error(data.message || "Signup failed");
+      toast.error(data.message || "Signup failed")
+      return;
     } 
     toast.success("Account Created Successfully");
     router.push("/login")
